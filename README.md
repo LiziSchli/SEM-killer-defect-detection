@@ -1,4 +1,4 @@
-# sem-killer-defect-detection
+# SEM-killer-defect-detection
 
 This project demonstrates a semi-automated computer vision workflow for identifying fatigue-critical killer defects in SEM fractography images. The user draws a rough polygon around a candidate region, and the pipeline refines the contour automatically with OpenCV-based edge detection and morphology. The repository also includes utilities for filename standardisation, magnification-aware scaling, and manual downstream labeling.
 
@@ -30,7 +30,7 @@ This repository is a portfolio-friendly version of that workflow. It focuses on 
 3. Let the user draw a rough polygon around the suspected killer defect.
 4. Refine the candidate contour automatically inside that region of interest.
 5. Save annotated overlays and contour metadata for later measurement.
-6. Optionally review images one by one and assign manual downstream labels such as `I` or `S`.
+6. Optionally review images one by one and assign manual downstream labels such as `I` or `S`. `I`: internal defect; `S`: surface defect. 
 
 ## Example Images
 
